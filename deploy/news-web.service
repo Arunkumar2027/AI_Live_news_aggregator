@@ -1,0 +1,20 @@
+[Unit]
+Description=News Aggregator - Web Frontend (gunicorn)
+After=network.target
+
+[Service]
+Type=simple
+User=deploy
+WorkingDirectory=/home/deploy/news_aggregator
+EnvironmentFile=/home/deploy/news_aggregator/.env
+ExecStart=/home/deploy/news_aggregator/venv/bin/gunicorn \
+    --workers 2 \
+    --bind 127.0.0.1:8000 \
+    --access-logfile /home/deploy/news_aggregator/gunicorn-access.log \
+    --error-logfile /home/deploy/news_aggregator/gunicorn-error.log \
+    app:app
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

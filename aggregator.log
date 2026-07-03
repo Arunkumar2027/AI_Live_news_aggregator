@@ -1,0 +1,332 @@
+2026-07-04 01:07:42,325 [INFO] === Aggregator run started: 69 feeds ===
+2026-07-04 01:07:42,964 [WARNING] Gemini call failed (attempt 1) for '‘AI can make access to healthcare affordable’': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:07:46,123 [WARNING] Gemini call failed (attempt 2) for '‘AI can make access to healthcare affordable’': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:07:49,126 [ERROR] Gemini classification failed twice for '‘AI can make access to healthcare affordable’' — using fallback
+2026-07-04 01:07:49,147 [INFO] Saved [The Hindu - National] ‘AI can make access to healthcare affordable’ -> Culture
+2026-07-04 01:07:53,802 [WARNING] Gemini call failed (attempt 1) for 'Officials not obliged to attend ‘review’ meetings with Governor, says T.N. Law Minister': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:07:56,951 [WARNING] Gemini call failed (attempt 2) for 'Officials not obliged to attend ‘review’ meetings with Governor, says T.N. Law Minister': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:07:59,953 [ERROR] Gemini classification failed twice for 'Officials not obliged to attend ‘review’ meetings with Governor, says T.N. Law Minister' — using fallback
+2026-07-04 01:07:59,971 [INFO] Saved [The Hindu - National] Officials not obliged to attend ‘review’ meetings with Governor, says  -> Culture
+2026-07-04 01:08:04,633 [WARNING] Gemini call failed (attempt 1) for 'Petitioner submits crucial document on Salkam cheruvu illegal structures': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:08:07,769 [WARNING] Gemini call failed (attempt 2) for 'Petitioner submits crucial document on Salkam cheruvu illegal structures': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:08:10,770 [ERROR] Gemini classification failed twice for 'Petitioner submits crucial document on Salkam cheruvu illegal structures' — using fallback
+2026-07-04 01:08:10,794 [INFO] Saved [The Hindu - National] Petitioner submits crucial document on Salkam cheruvu illegal structur -> Culture
+2026-07-04 01:08:15,446 [WARNING] Gemini call failed (attempt 1) for 'Ram temple donation theft: RSS calls for Hindu unity, seeks strict action against those guilty': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:08:18,609 [WARNING] Gemini call failed (attempt 2) for 'Ram temple donation theft: RSS calls for Hindu unity, seeks strict action against those guilty': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:08:21,610 [ERROR] Gemini classification failed twice for 'Ram temple donation theft: RSS calls for Hindu unity, seeks strict action against those guilty' — using fallback
+2026-07-04 01:08:21,622 [INFO] Saved [The Hindu - National] Ram temple donation theft: RSS calls for Hindu unity, seeks strict act -> Culture
+2026-07-04 01:08:26,255 [WARNING] Gemini call failed (attempt 1) for 'First Graduation ceremony of Bright B-School on Sunday': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:08:29,412 [WARNING] Gemini call failed (attempt 2) for 'First Graduation ceremony of Bright B-School on Sunday': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:08:32,423 [ERROR] Gemini classification failed twice for 'First Graduation ceremony of Bright B-School on Sunday' — using fallback
+2026-07-04 01:08:32,430 [INFO] Saved [The Hindu - National] First Graduation ceremony of Bright B-School on Sunday -> Culture
+2026-07-04 01:08:37,070 [WARNING] Gemini call failed (attempt 1) for 'CPI condemns extension of Kanniyakumari atomic mining project permit': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:08:40,213 [WARNING] Gemini call failed (attempt 2) for 'CPI condemns extension of Kanniyakumari atomic mining project permit': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:08:43,214 [ERROR] Gemini classification failed twice for 'CPI condemns extension of Kanniyakumari atomic mining project permit' — using fallback
+2026-07-04 01:08:43,222 [INFO] Saved [The Hindu - National] CPI condemns extension of Kanniyakumari atomic mining project permit -> Culture
+2026-07-04 01:08:47,867 [WARNING] Gemini call failed (attempt 1) for 'NGO, villagers, rejuvenate medieval-era stepwell': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:08:51,016 [WARNING] Gemini call failed (attempt 2) for 'NGO, villagers, rejuvenate medieval-era stepwell': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:08:54,017 [ERROR] Gemini classification failed twice for 'NGO, villagers, rejuvenate medieval-era stepwell' — using fallback
+2026-07-04 01:08:54,025 [INFO] Saved [The Hindu - National] NGO, villagers, rejuvenate medieval-era stepwell -> Culture
+2026-07-04 01:08:58,664 [WARNING] Gemini call failed (attempt 1) for 'TVK government will ensure that all MoUs signed for investments in Tamil Nadu are executed, says Industries Minister': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:09:01,799 [WARNING] Gemini call failed (attempt 2) for 'TVK government will ensure that all MoUs signed for investments in Tamil Nadu are executed, says Industries Minister': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:09:04,799 [ERROR] Gemini classification failed twice for 'TVK government will ensure that all MoUs signed for investments in Tamil Nadu are executed, says Industries Minister' — using fallback
+2026-07-04 01:09:04,807 [INFO] Saved [The Hindu - National] TVK government will ensure that all MoUs signed for investments in Tam -> Culture
+2026-07-04 01:09:09,446 [WARNING] Gemini call failed (attempt 1) for 'Continuous skill development key to academic excellence: Vikram Visaji': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:09:12,586 [WARNING] Gemini call failed (attempt 2) for 'Continuous skill development key to academic excellence: Vikram Visaji': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:09:15,587 [ERROR] Gemini classification failed twice for 'Continuous skill development key to academic excellence: Vikram Visaji' — using fallback
+2026-07-04 01:09:15,592 [INFO] Saved [The Hindu - National] Continuous skill development key to academic excellence: Vikram Visaji -> Culture
+2026-07-04 01:09:20,252 [WARNING] Gemini call failed (attempt 1) for 'Erstwhile Mysore royal family forays into specialty coffee, unveils Berunda Coffee': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:09:23,407 [WARNING] Gemini call failed (attempt 2) for 'Erstwhile Mysore royal family forays into specialty coffee, unveils Berunda Coffee': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:09:26,409 [ERROR] Gemini classification failed twice for 'Erstwhile Mysore royal family forays into specialty coffee, unveils Berunda Coffee' — using fallback
+2026-07-04 01:09:26,415 [INFO] Saved [The Hindu - National] Erstwhile Mysore royal family forays into specialty coffee, unveils Be -> Culture
+2026-07-04 01:09:31,051 [WARNING] Gemini call failed (attempt 1) for 'Bus that offered free travel for men fined for permit violation in Kerala': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:09:34,191 [WARNING] Gemini call failed (attempt 2) for 'Bus that offered free travel for men fined for permit violation in Kerala': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:09:37,193 [ERROR] Gemini classification failed twice for 'Bus that offered free travel for men fined for permit violation in Kerala' — using fallback
+2026-07-04 01:09:37,200 [INFO] Saved [The Hindu - National] Bus that offered free travel for men fined for permit violation in Ker -> Culture
+2026-07-04 01:09:41,843 [WARNING] Gemini call failed (attempt 1) for 'Activist flags ‘failed assurances’ to\xa0NGT\xa0after fire at Bandhwari\xa0landfill, seeks\xa0probe by pollution control body': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:09:44,997 [WARNING] Gemini call failed (attempt 2) for 'Activist flags ‘failed assurances’ to\xa0NGT\xa0after fire at Bandhwari\xa0landfill, seeks\xa0probe by pollution control body': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:09:47,998 [ERROR] Gemini classification failed twice for 'Activist flags ‘failed assurances’ to\xa0NGT\xa0after fire at Bandhwari\xa0landfill, seeks\xa0probe by pollution control body' — using fallback
+2026-07-04 01:09:48,004 [INFO] Saved [The Hindu - National] Activist flags ‘failed assurances’ to NGT after fire at Bandhwari land -> Culture
+2026-07-04 01:09:52,653 [WARNING] Gemini call failed (attempt 1) for 'BJP spokesperson condemns Minister’s comments on Governor': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:09:55,803 [WARNING] Gemini call failed (attempt 2) for 'BJP spokesperson condemns Minister’s comments on Governor': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:09:58,804 [ERROR] Gemini classification failed twice for 'BJP spokesperson condemns Minister’s comments on Governor' — using fallback
+2026-07-04 01:09:58,814 [INFO] Saved [The Hindu - National] BJP spokesperson condemns Minister’s comments on Governor -> Culture
+2026-07-04 01:10:03,465 [WARNING] Gemini call failed (attempt 1) for 'Minister directs officers to keep adequate stock of seeds and fertiliser to supply farmers': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:10:06,608 [WARNING] Gemini call failed (attempt 2) for 'Minister directs officers to keep adequate stock of seeds and fertiliser to supply farmers': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:10:09,609 [ERROR] Gemini classification failed twice for 'Minister directs officers to keep adequate stock of seeds and fertiliser to supply farmers' — using fallback
+2026-07-04 01:10:09,620 [INFO] Saved [The Hindu - National] Minister directs officers to keep adequate stock of seeds and fertilis -> Culture
+2026-07-04 01:10:14,266 [WARNING] Gemini call failed (attempt 1) for 'El Nino beckons Telangana Irrigation Minister to call for plan prioritising drinking water over irrigation': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:10:17,399 [WARNING] Gemini call failed (attempt 2) for 'El Nino beckons Telangana Irrigation Minister to call for plan prioritising drinking water over irrigation': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:15:03,957 [INFO] === Aggregator run started: 69 feeds ===
+2026-07-04 01:15:04,424 [WARNING] Gemini call failed (attempt 1) for 'Engineers key to accelerating Kalyana Karnataka’s development: KKRDB Secretary': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:15:07,559 [WARNING] Gemini call failed (attempt 2) for 'Engineers key to accelerating Kalyana Karnataka’s development: KKRDB Secretary': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:15:10,560 [ERROR] Gemini classification failed twice for 'Engineers key to accelerating Kalyana Karnataka’s development: KKRDB Secretary' — using fallback
+2026-07-04 01:15:10,569 [INFO] Saved [The Hindu - National] Engineers key to accelerating Kalyana Karnataka’s development: KKRDB S -> Culture
+2026-07-04 01:15:15,223 [WARNING] Gemini call failed (attempt 1) for 'JSP leader seeks action on YSRCP MLC over ‘derogatory’ comments on Pawan Kalyan': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:15:18,362 [WARNING] Gemini call failed (attempt 2) for 'JSP leader seeks action on YSRCP MLC over ‘derogatory’ comments on Pawan Kalyan': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:15:21,364 [ERROR] Gemini classification failed twice for 'JSP leader seeks action on YSRCP MLC over ‘derogatory’ comments on Pawan Kalyan' — using fallback
+2026-07-04 01:15:21,372 [INFO] Saved [The Hindu - National] JSP leader seeks action on YSRCP MLC over ‘derogatory’ comments on Paw -> Culture
+2026-07-04 01:15:26,032 [WARNING] Gemini call failed (attempt 1) for 'PWD reforms to speed up projects in Kerala, says Minister P.K. Basheer': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:15:29,175 [WARNING] Gemini call failed (attempt 2) for 'PWD reforms to speed up projects in Kerala, says Minister P.K. Basheer': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:15:32,177 [ERROR] Gemini classification failed twice for 'PWD reforms to speed up projects in Kerala, says Minister P.K. Basheer' — using fallback
+2026-07-04 01:15:32,184 [INFO] Saved [The Hindu - National] PWD reforms to speed up projects in Kerala, says Minister P.K. Basheer -> Culture
+2026-07-04 01:15:36,828 [WARNING] Gemini call failed (attempt 1) for '\u200bManufacturing justice: On the top court, AI use observations': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:15:39,983 [WARNING] Gemini call failed (attempt 2) for '\u200bManufacturing justice: On the top court, AI use observations': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:15:42,983 [ERROR] Gemini classification failed twice for '\u200bManufacturing justice: On the top court, AI use observations' — using fallback
+2026-07-04 01:15:47,678 [WARNING] Gemini call failed (attempt 1) for 'El Nino beckons Telangana Irrigation Minister to call for plan prioritising drinking water over irrigation': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:15:50,819 [WARNING] Gemini call failed (attempt 2) for 'El Nino beckons Telangana Irrigation Minister to call for plan prioritising drinking water over irrigation': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:15:53,820 [ERROR] Gemini classification failed twice for 'El Nino beckons Telangana Irrigation Minister to call for plan prioritising drinking water over irrigation' — using fallback
+2026-07-04 01:15:53,828 [INFO] Saved [The Hindu - National] El Nino beckons Telangana Irrigation Minister to call for plan priorit -> Culture
+2026-07-04 01:15:58,468 [WARNING] Gemini call failed (attempt 1) for 'Assam girl dies a month after assault by stalker killed in encounter': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:16:01,607 [WARNING] Gemini call failed (attempt 2) for 'Assam girl dies a month after assault by stalker killed in encounter': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:16:04,608 [ERROR] Gemini classification failed twice for 'Assam girl dies a month after assault by stalker killed in encounter' — using fallback
+2026-07-04 01:16:04,614 [INFO] Saved [The Hindu - National] Assam girl dies a month after assault by stalker killed in encounter -> Culture
+2026-07-04 01:18:36,626 [INFO] === Aggregator run started: 69 feeds ===
+2026-07-04 01:18:37,168 [WARNING] Gemini call failed (attempt 1) for 'Supreme Court orders status quo on audit of Delhi discoms': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:18:40,325 [WARNING] Gemini call failed (attempt 2) for 'Supreme Court orders status quo on audit of Delhi discoms': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:18:43,327 [ERROR] Gemini classification failed twice for 'Supreme Court orders status quo on audit of Delhi discoms' — using fallback
+2026-07-04 01:18:43,333 [INFO] Saved [The Hindu - National] Supreme Court orders status quo on audit of Delhi discoms -> Culture
+2026-07-04 01:18:47,994 [WARNING] Gemini call failed (attempt 1) for 'BJP ready for Congress-BRS debate, says Ramchander Rao': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:18:51,156 [WARNING] Gemini call failed (attempt 2) for 'BJP ready for Congress-BRS debate, says Ramchander Rao': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:18:54,156 [ERROR] Gemini classification failed twice for 'BJP ready for Congress-BRS debate, says Ramchander Rao' — using fallback
+2026-07-04 01:18:54,164 [INFO] Saved [The Hindu - National] BJP ready for Congress-BRS debate, says Ramchander Rao -> Culture
+2026-07-04 01:18:58,821 [WARNING] Gemini call failed (attempt 1) for '66% women in IIM-Kozhikode PGP cohort': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:19:01,962 [WARNING] Gemini call failed (attempt 2) for '66% women in IIM-Kozhikode PGP cohort': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:19:04,965 [ERROR] Gemini classification failed twice for '66% women in IIM-Kozhikode PGP cohort' — using fallback
+2026-07-04 01:19:04,972 [INFO] Saved [The Hindu - National] 66% women in IIM-Kozhikode PGP cohort -> Culture
+2026-07-04 01:19:09,629 [WARNING] Gemini call failed (attempt 1) for 'Ammonia gas leak: Death toll rises to 18': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:19:12,765 [WARNING] Gemini call failed (attempt 2) for 'Ammonia gas leak: Death toll rises to 18': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:19:15,766 [ERROR] Gemini classification failed twice for 'Ammonia gas leak: Death toll rises to 18' — using fallback
+2026-07-04 01:19:15,773 [INFO] Saved [The Hindu - National] Ammonia gas leak: Death toll rises to 18 -> Culture
+2026-07-04 01:19:20,428 [WARNING] Gemini call failed (attempt 1) for 'BJP playing politics over footpath clearance, says Karnataka Chief Minister': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:19:23,582 [WARNING] Gemini call failed (attempt 2) for 'BJP playing politics over footpath clearance, says Karnataka Chief Minister': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:19:26,583 [ERROR] Gemini classification failed twice for 'BJP playing politics over footpath clearance, says Karnataka Chief Minister' — using fallback
+2026-07-04 01:19:26,589 [INFO] Saved [The Hindu - National] BJP playing politics over footpath clearance, says Karnataka Chief Min -> Culture
+2026-07-04 01:19:31,514 [WARNING] Gemini call failed (attempt 1) for "Brazil's Lula blasts Flavio Bolsonaro for requesting U.S. tariff delay": 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:19:34,668 [WARNING] Gemini call failed (attempt 2) for "Brazil's Lula blasts Flavio Bolsonaro for requesting U.S. tariff delay": 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:19:37,670 [ERROR] Gemini classification failed twice for "Brazil's Lula blasts Flavio Bolsonaro for requesting U.S. tariff delay" — using fallback
+2026-07-04 01:19:37,675 [INFO] Saved [The Hindu - International] Brazil's Lula blasts Flavio Bolsonaro for requesting U.S. tariff delay -> Culture
+2026-07-04 01:19:42,321 [WARNING] Gemini call failed (attempt 1) for "UN issues 'red alert' over 'catastrophe' in Sudan's El-Obeid": 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:19:45,452 [WARNING] Gemini call failed (attempt 2) for "UN issues 'red alert' over 'catastrophe' in Sudan's El-Obeid": 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:19:48,453 [ERROR] Gemini classification failed twice for "UN issues 'red alert' over 'catastrophe' in Sudan's El-Obeid" — using fallback
+2026-07-04 01:19:48,460 [INFO] Saved [The Hindu - International] UN issues 'red alert' over 'catastrophe' in Sudan's El-Obeid -> Culture
+2026-07-04 01:19:53,089 [WARNING] Gemini call failed (attempt 1) for 'U.S. withdrew forces from Nigeria after operation against ISIS, AFRICOM chief says': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:19:56,229 [WARNING] Gemini call failed (attempt 2) for 'U.S. withdrew forces from Nigeria after operation against ISIS, AFRICOM chief says': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:19:59,230 [ERROR] Gemini classification failed twice for 'U.S. withdrew forces from Nigeria after operation against ISIS, AFRICOM chief says' — using fallback
+2026-07-04 01:19:59,238 [INFO] Saved [The Hindu - International] U.S. withdrew forces from Nigeria after operation against ISIS, AFRICO -> Culture
+2026-07-04 01:20:03,874 [WARNING] Gemini call failed (attempt 1) for 'Iran prepares for weeklong\xa0funeral of late Supreme Leader Ayatollah Ali Khamenei, killed in war': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:20:07,020 [WARNING] Gemini call failed (attempt 2) for 'Iran prepares for weeklong\xa0funeral of late Supreme Leader Ayatollah Ali Khamenei, killed in war': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:20:10,021 [ERROR] Gemini classification failed twice for 'Iran prepares for weeklong\xa0funeral of late Supreme Leader Ayatollah Ali Khamenei, killed in war' — using fallback
+2026-07-04 01:20:10,028 [INFO] Saved [The Hindu - International] Iran prepares for weeklong funeral of late Supreme Leader Ayatollah Al -> Culture
+2026-07-04 01:20:14,680 [WARNING] Gemini call failed (attempt 1) for 'West Asia war LIVE: Ayatollah Khamenei laid in state in Tehran ahead of weeklong mass funeral': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:20:17,819 [WARNING] Gemini call failed (attempt 2) for 'West Asia war LIVE: Ayatollah Khamenei laid in state in Tehran ahead of weeklong mass funeral': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:20:20,820 [ERROR] Gemini classification failed twice for 'West Asia war LIVE: Ayatollah Khamenei laid in state in Tehran ahead of weeklong mass funeral' — using fallback
+2026-07-04 01:20:20,836 [INFO] Saved [The Hindu - International] West Asia war LIVE: Ayatollah Khamenei laid in state in Tehran ahead o -> Culture
+2026-07-04 01:20:25,469 [WARNING] Gemini call failed (attempt 1) for 'Russia, Ukraine exchange deadly strikes after massive Kyiv attack': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:20:28,598 [WARNING] Gemini call failed (attempt 2) for 'Russia, Ukraine exchange deadly strikes after massive Kyiv attack': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:20:31,599 [ERROR] Gemini classification failed twice for 'Russia, Ukraine exchange deadly strikes after massive Kyiv attack' — using fallback
+2026-07-04 01:20:31,614 [INFO] Saved [The Hindu - International] Russia, Ukraine exchange deadly strikes after massive Kyiv attack -> Culture
+2026-07-04 01:20:36,259 [WARNING] Gemini call failed (attempt 1) for "China accuses critics of ethnic unity law of 'spreading falsehoods'": 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:20:39,400 [WARNING] Gemini call failed (attempt 2) for "China accuses critics of ethnic unity law of 'spreading falsehoods'": 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:20:42,401 [ERROR] Gemini classification failed twice for "China accuses critics of ethnic unity law of 'spreading falsehoods'" — using fallback
+2026-07-04 01:20:42,415 [INFO] Saved [The Hindu - International] China accuses critics of ethnic unity law of 'spreading falsehoods' -> Culture
+2026-07-04 01:20:47,063 [WARNING] Gemini call failed (attempt 1) for 'Watch: INDIA bloc writes to CJI over SIR, EC misconduct | Above the Fold | 03.07.2026': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:20:50,202 [WARNING] Gemini call failed (attempt 2) for 'Watch: INDIA bloc writes to CJI over SIR, EC misconduct | Above the Fold | 03.07.2026': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:20:53,203 [ERROR] Gemini classification failed twice for 'Watch: INDIA bloc writes to CJI over SIR, EC misconduct | Above the Fold | 03.07.2026' — using fallback
+2026-07-04 01:20:53,218 [INFO] Saved [The Hindu - International] Watch: INDIA bloc writes to CJI over SIR, EC misconduct | Above the Fo -> Culture
+2026-07-04 01:20:57,869 [WARNING] Gemini call failed (attempt 1) for 'Gulf oil exports jump in June on record UAE flows': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:21:01,005 [WARNING] Gemini call failed (attempt 2) for 'Gulf oil exports jump in June on record UAE flows': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:21:04,006 [ERROR] Gemini classification failed twice for 'Gulf oil exports jump in June on record UAE flows' — using fallback
+2026-07-04 01:21:04,027 [INFO] Saved [The Hindu - International] Gulf oil exports jump in June on record UAE flows -> Culture
+2026-07-04 01:21:08,667 [WARNING] Gemini call failed (attempt 1) for 'Interpol names suspect in Monaco bombing that reportedly targeted Russia-linked Ukrainian tycoon': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:21:11,810 [WARNING] Gemini call failed (attempt 2) for 'Interpol names suspect in Monaco bombing that reportedly targeted Russia-linked Ukrainian tycoon': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:21:14,812 [ERROR] Gemini classification failed twice for 'Interpol names suspect in Monaco bombing that reportedly targeted Russia-linked Ukrainian tycoon' — using fallback
+2026-07-04 01:21:14,839 [INFO] Saved [The Hindu - International] Interpol names suspect in Monaco bombing that reportedly targeted Russ -> Culture
+2026-07-04 01:21:19,465 [WARNING] Gemini call failed (attempt 1) for 'India-Japan ties should not target third party: China': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:21:22,609 [WARNING] Gemini call failed (attempt 2) for 'India-Japan ties should not target third party: China': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:21:25,611 [ERROR] Gemini classification failed twice for 'India-Japan ties should not target third party: China' — using fallback
+2026-07-04 01:21:25,736 [INFO] Saved [The Hindu - International] India-Japan ties should not target third party: China -> Culture
+2026-07-04 01:21:30,381 [WARNING] Gemini call failed (attempt 1) for 'Sri Lanka: Ex-Navy chief\xa0arrested\xa0over recruitment of Rajapaksa’s son': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:21:33,527 [WARNING] Gemini call failed (attempt 2) for 'Sri Lanka: Ex-Navy chief\xa0arrested\xa0over recruitment of Rajapaksa’s son': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:21:36,528 [ERROR] Gemini classification failed twice for 'Sri Lanka: Ex-Navy chief\xa0arrested\xa0over recruitment of Rajapaksa’s son' — using fallback
+2026-07-04 01:21:36,540 [INFO] Saved [The Hindu - International] Sri Lanka: Ex-Navy chief arrested over recruitment of Rajapaksa’s son -> Culture
+2026-07-04 01:21:41,178 [WARNING] Gemini call failed (attempt 1) for 'Australian Prime Minister condemns delay of changes to child social media ban': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:21:44,318 [WARNING] Gemini call failed (attempt 2) for 'Australian Prime Minister condemns delay of changes to child social media ban': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:21:47,319 [ERROR] Gemini classification failed twice for 'Australian Prime Minister condemns delay of changes to child social media ban' — using fallback
+2026-07-04 01:21:47,327 [INFO] Saved [The Hindu - International] Australian Prime Minister condemns delay of changes to child social me -> Culture
+2026-07-04 01:21:51,974 [WARNING] Gemini call failed (attempt 1) for 'America at 250: Caught between hope and doubt': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:21:55,115 [WARNING] Gemini call failed (attempt 2) for 'America at 250: Caught between hope and doubt': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:21:58,116 [ERROR] Gemini classification failed twice for 'America at 250: Caught between hope and doubt' — using fallback
+2026-07-04 01:21:58,125 [INFO] Saved [The Hindu - International] America at 250: Caught between hope and doubt -> Culture
+2026-07-04 01:22:02,773 [WARNING] Gemini call failed (attempt 1) for 'US envoy says Cook Islands minerals are a top priority': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:22:05,912 [WARNING] Gemini call failed (attempt 2) for 'US envoy says Cook Islands minerals are a top priority': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:22:08,913 [ERROR] Gemini classification failed twice for 'US envoy says Cook Islands minerals are a top priority' — using fallback
+2026-07-04 01:22:08,923 [INFO] Saved [The Hindu - International] US envoy says Cook Islands minerals are a top priority -> Culture
+2026-07-04 01:22:13,565 [WARNING] Gemini call failed (attempt 1) for 'Watch: What explains the rise of women-owned businesses in Afghanistan?': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:22:16,700 [WARNING] Gemini call failed (attempt 2) for 'Watch: What explains the rise of women-owned businesses in Afghanistan?': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:22:19,701 [ERROR] Gemini classification failed twice for 'Watch: What explains the rise of women-owned businesses in Afghanistan?' — using fallback
+2026-07-04 01:22:19,708 [INFO] Saved [The Hindu - International] Watch: What explains the rise of women-owned businesses in Afghanistan -> Culture
+2026-07-04 01:22:24,348 [WARNING] Gemini call failed (attempt 1) for 'America at 250: The Indian diaspora at a crossroads': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:22:27,502 [WARNING] Gemini call failed (attempt 2) for 'America at 250: The Indian diaspora at a crossroads': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:22:30,504 [ERROR] Gemini classification failed twice for 'America at 250: The Indian diaspora at a crossroads' — using fallback
+2026-07-04 01:22:30,518 [INFO] Saved [The Hindu - International] America at 250: The Indian diaspora at a crossroads -> Culture
+2026-07-04 01:22:35,167 [WARNING] Gemini call failed (attempt 1) for 'NATO leaders to gather in Ankara, aiming to smooth over tensions with Trump': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:22:38,311 [WARNING] Gemini call failed (attempt 2) for 'NATO leaders to gather in Ankara, aiming to smooth over tensions with Trump': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:22:41,313 [ERROR] Gemini classification failed twice for 'NATO leaders to gather in Ankara, aiming to smooth over tensions with Trump' — using fallback
+2026-07-04 01:22:41,320 [INFO] Saved [The Hindu - International] NATO leaders to gather in Ankara, aiming to smooth over tensions with  -> Culture
+2026-07-04 01:22:45,967 [WARNING] Gemini call failed (attempt 1) for 'Fans mark release of new Haruki Murakami novel at midnight event in Tokyo': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:22:49,106 [WARNING] Gemini call failed (attempt 2) for 'Fans mark release of new Haruki Murakami novel at midnight event in Tokyo': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:22:52,108 [ERROR] Gemini classification failed twice for 'Fans mark release of new Haruki Murakami novel at midnight event in Tokyo' — using fallback
+2026-07-04 01:22:52,117 [INFO] Saved [The Hindu - International] Fans mark release of new Haruki Murakami novel at midnight event in To -> Culture
+2026-07-04 01:22:56,771 [WARNING] Gemini call failed (attempt 1) for 'Eastern heat threatens FIFA World Cup players and fans': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:25:42,835 [INFO] === Aggregator run started: 69 feeds ===
+2026-07-04 01:25:43,413 [WARNING] Gemini call failed (attempt 1) for 'Centre orders blocking of battery management apps used to turn off e-rickshaws': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:25:46,554 [WARNING] Gemini call failed (attempt 2) for 'Centre orders blocking of battery management apps used to turn off e-rickshaws': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:25:49,559 [ERROR] Gemini classification failed twice for 'Centre orders blocking of battery management apps used to turn off e-rickshaws' — using fallback
+2026-07-04 01:25:49,567 [INFO] Saved [The Hindu - National] Centre orders blocking of battery management apps used to turn off e-r -> Culture
+2026-07-04 01:25:54,223 [WARNING] Gemini call failed (attempt 1) for 'Decide plea against Dhruv Rathee’s video within 15 days: Delhi HC to Centre': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:25:57,365 [WARNING] Gemini call failed (attempt 2) for 'Decide plea against Dhruv Rathee’s video within 15 days: Delhi HC to Centre': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:26:00,365 [ERROR] Gemini classification failed twice for 'Decide plea against Dhruv Rathee’s video within 15 days: Delhi HC to Centre' — using fallback
+2026-07-04 01:26:00,371 [INFO] Saved [The Hindu - National] Decide plea against Dhruv Rathee’s video within 15 days: Delhi HC to C -> Culture
+2026-07-04 01:26:05,237 [WARNING] Gemini call failed (attempt 1) for 'Eastern heat threatens FIFA World Cup players and fans': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:26:08,478 [WARNING] Gemini call failed (attempt 2) for 'Eastern heat threatens FIFA World Cup players and fans': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:26:11,479 [ERROR] Gemini classification failed twice for 'Eastern heat threatens FIFA World Cup players and fans' — using fallback
+2026-07-04 01:26:11,490 [INFO] Saved [The Hindu - International] Eastern heat threatens FIFA World Cup players and fans -> Culture
+2026-07-04 01:26:16,156 [WARNING] Gemini call failed (attempt 1) for 'Myanmar ex-junta chief makes first ASEAN outing as civilian leader': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:26:19,331 [WARNING] Gemini call failed (attempt 2) for 'Myanmar ex-junta chief makes first ASEAN outing as civilian leader': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:26:22,332 [ERROR] Gemini classification failed twice for 'Myanmar ex-junta chief makes first ASEAN outing as civilian leader' — using fallback
+2026-07-04 01:26:22,347 [INFO] Saved [The Hindu - International] Myanmar ex-junta chief makes first ASEAN outing as civilian leader -> Culture
+2026-07-04 01:26:27,023 [WARNING] Gemini call failed (attempt 1) for "Venezuela's Acting President Rodríguez  angrily defends earthquake response": 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:26:30,185 [WARNING] Gemini call failed (attempt 2) for "Venezuela's Acting President Rodríguez  angrily defends earthquake response": 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:26:33,187 [ERROR] Gemini classification failed twice for "Venezuela's Acting President Rodríguez  angrily defends earthquake response" — using fallback
+2026-07-04 01:26:33,202 [INFO] Saved [The Hindu - International] Venezuela's Acting President Rodríguez  angrily defends earthquake res -> Culture
+2026-07-04 01:26:37,845 [WARNING] Gemini call failed (attempt 1) for "40 killed after bus falls into ravine in Pakistan's Khyber Pakhtunkhwa": 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:26:40,990 [WARNING] Gemini call failed (attempt 2) for "40 killed after bus falls into ravine in Pakistan's Khyber Pakhtunkhwa": 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:26:43,992 [ERROR] Gemini classification failed twice for "40 killed after bus falls into ravine in Pakistan's Khyber Pakhtunkhwa" — using fallback
+2026-07-04 01:26:44,007 [INFO] Saved [The Hindu - International] 40 killed after bus falls into ravine in Pakistan's Khyber Pakhtunkhwa -> Culture
+2026-07-04 01:26:48,720 [WARNING] Gemini call failed (attempt 1) for 'France deaths rose by 30% during heatwave': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:26:51,870 [WARNING] Gemini call failed (attempt 2) for 'France deaths rose by 30% during heatwave': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:26:54,871 [ERROR] Gemini classification failed twice for 'France deaths rose by 30% during heatwave' — using fallback
+2026-07-04 01:26:54,878 [INFO] Saved [The Hindu - International] France deaths rose by 30% during heatwave -> Culture
+2026-07-04 01:26:59,575 [WARNING] Gemini call failed (attempt 1) for 'Projected ‘super typhoon’ barrels towards U.S. Pacific islands': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:27:02,749 [WARNING] Gemini call failed (attempt 2) for 'Projected ‘super typhoon’ barrels towards U.S. Pacific islands': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:27:05,750 [ERROR] Gemini classification failed twice for 'Projected ‘super typhoon’ barrels towards U.S. Pacific islands' — using fallback
+2026-07-04 01:27:05,763 [INFO] Saved [The Hindu - International] Projected ‘super typhoon’ barrels towards U.S. Pacific islands -> Culture
+2026-07-04 01:27:10,637 [WARNING] Gemini call failed (attempt 1) for 'Govt. says ethanol blending backed by extensive trials and best practices as concerns linger despite clarifications': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:27:13,760 [WARNING] Gemini call failed (attempt 2) for 'Govt. says ethanol blending backed by extensive trials and best practices as concerns linger despite clarifications': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:27:16,762 [ERROR] Gemini classification failed twice for 'Govt. says ethanol blending backed by extensive trials and best practices as concerns linger despite clarifications' — using fallback
+2026-07-04 01:27:16,778 [INFO] Saved [The Hindu - Business] Govt. says ethanol blending backed by extensive trials and best practi -> Culture
+2026-07-04 01:27:21,488 [WARNING] Gemini call failed (attempt 1) for 'HCLTech wins $1.14 billion deal with European firm': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:27:24,631 [WARNING] Gemini call failed (attempt 2) for 'HCLTech wins $1.14 billion deal with European firm': 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 01:27:27,632 [ERROR] Gemini classification failed twice for 'HCLTech wins $1.14 billion deal with European firm' — using fallback
+2026-07-04 01:27:27,648 [INFO] Saved [The Hindu - Business] HCLTech wins $1.14 billion deal with European firm -> Culture
+2026-07-04 01:27:43,004 [WARNING] Gemini call failed (attempt 1) for 'Finance Ministry relaxes restrictions on four China-linked companies to bid for government power projects': 401 Request had invalid authentication credentials. Expected OAuth 2 access token, login cookie or other valid authentication credential. See https://developers.google.com/identity/sign-in/web/devconsole-project. [reason: "ACCESS_TOKEN_TYPE_UNSUPPORTED"
+metadata {
+  key: "service"
+  value: "generativelanguage.googleapis.com"
+}
+metadata {
+  key: "method"
+  value: "google.ai.generativelanguage.v1beta.GenerativeService.GenerateContent"
+}
+]
+2026-07-04 01:27:46,067 [WARNING] Gemini call failed (attempt 2) for 'Finance Ministry relaxes restrictions on four China-linked companies to bid for government power projects': 401 Request had invalid authentication credentials. Expected OAuth 2 access token, login cookie or other valid authentication credential. See https://developers.google.com/identity/sign-in/web/devconsole-project. [reason: "ACCESS_TOKEN_TYPE_UNSUPPORTED"
+metadata {
+  key: "service"
+  value: "generativelanguage.googleapis.com"
+}
+metadata {
+  key: "method"
+  value: "google.ai.generativelanguage.v1beta.GenerativeService.GenerateContent"
+}
+]
+2026-07-04 01:27:49,068 [ERROR] Gemini classification failed twice for 'Finance Ministry relaxes restrictions on four China-linked companies to bid for government power projects' — using fallback
+2026-07-04 01:27:49,080 [INFO] Saved [The Hindu - Business] Finance Ministry relaxes restrictions on four China-linked companies t -> Culture
+2026-07-04 01:27:53,651 [WARNING] Gemini call failed (attempt 1) for 'Unsecured business loans shows signs of stress': 401 Request had invalid authentication credentials. Expected OAuth 2 access token, login cookie or other valid authentication credential. See https://developers.google.com/identity/sign-in/web/devconsole-project. [reason: "ACCESS_TOKEN_TYPE_UNSUPPORTED"
+metadata {
+  key: "service"
+  value: "generativelanguage.googleapis.com"
+}
+metadata {
+  key: "method"
+  value: "google.ai.generativelanguage.v1beta.GenerativeService.GenerateContent"
+}
+]
+2026-07-04 01:27:56,718 [WARNING] Gemini call failed (attempt 2) for 'Unsecured business loans shows signs of stress': 401 Request had invalid authentication credentials. Expected OAuth 2 access token, login cookie or other valid authentication credential. See https://developers.google.com/identity/sign-in/web/devconsole-project. [reason: "ACCESS_TOKEN_TYPE_UNSUPPORTED"
+metadata {
+  key: "service"
+  value: "generativelanguage.googleapis.com"
+}
+metadata {
+  key: "method"
+  value: "google.ai.generativelanguage.v1beta.GenerativeService.GenerateContent"
+}
+]
+2026-07-04 01:27:59,720 [ERROR] Gemini classification failed twice for 'Unsecured business loans shows signs of stress' — using fallback
+2026-07-04 01:27:59,737 [INFO] Saved [The Hindu - Business] Unsecured business loans shows signs of stress -> Culture
+2026-07-04 01:28:04,301 [WARNING] Gemini call failed (attempt 1) for 'Assam estate sells India’s first matcha tea': 401 Request had invalid authentication credentials. Expected OAuth 2 access token, login cookie or other valid authentication credential. See https://developers.google.com/identity/sign-in/web/devconsole-project. [reason: "ACCESS_TOKEN_TYPE_UNSUPPORTED"
+metadata {
+  key: "service"
+  value: "generativelanguage.googleapis.com"
+}
+metadata {
+  key: "method"
+  value: "google.ai.generativelanguage.v1beta.GenerativeService.GenerateContent"
+}
+]
+2026-07-04 01:28:07,363 [WARNING] Gemini call failed (attempt 2) for 'Assam estate sells India’s first matcha tea': 401 Request had invalid authentication credentials. Expected OAuth 2 access token, login cookie or other valid authentication credential. See https://developers.google.com/identity/sign-in/web/devconsole-project. [reason: "ACCESS_TOKEN_TYPE_UNSUPPORTED"
+metadata {
+  key: "service"
+  value: "generativelanguage.googleapis.com"
+}
+metadata {
+  key: "method"
+  value: "google.ai.generativelanguage.v1beta.GenerativeService.GenerateContent"
+}
+]
+2026-07-04 01:28:10,364 [ERROR] Gemini classification failed twice for 'Assam estate sells India’s first matcha tea' — using fallback
+2026-07-04 01:28:10,372 [INFO] Saved [The Hindu - Business] Assam estate sells India’s first matcha tea -> Culture
+2026-07-04 01:28:14,946 [WARNING] Gemini call failed (attempt 1) for 'Rupee rises 14 paise to close at 95.21 against US dollar': 401 Request had invalid authentication credentials. Expected OAuth 2 access token, login cookie or other valid authentication credential. See https://developers.google.com/identity/sign-in/web/devconsole-project. [reason: "ACCESS_TOKEN_TYPE_UNSUPPORTED"
+metadata {
+  key: "service"
+  value: "generativelanguage.googleapis.com"
+}
+metadata {
+  key: "method"
+  value: "google.ai.generativelanguage.v1beta.GenerativeService.GenerateContent"
+}
+]
+2026-07-04 01:28:18,008 [WARNING] Gemini call failed (attempt 2) for 'Rupee rises 14 paise to close at 95.21 against US dollar': 401 Request had invalid authentication credentials. Expected OAuth 2 access token, login cookie or other valid authentication credential. See https://developers.google.com/identity/sign-in/web/devconsole-project. [reason: "ACCESS_TOKEN_TYPE_UNSUPPORTED"
+metadata {
+  key: "service"
+  value: "generativelanguage.googleapis.com"
+}
+metadata {
+  key: "method"
+  value: "google.ai.generativelanguage.v1beta.GenerativeService.GenerateContent"
+}
+]
+2026-07-04 01:28:21,009 [ERROR] Gemini classification failed twice for 'Rupee rises 14 paise to close at 95.21 against US dollar' — using fallback
+2026-07-04 01:28:21,022 [INFO] Saved [The Hindu - Business] Rupee rises 14 paise to close at 95.21 against US dollar -> Culture
+2026-07-04 01:28:25,586 [WARNING] Gemini call failed (attempt 1) for 'Stock markets take winning run to third day; Sensex climbs 262 points': 401 Request had invalid authentication credentials. Expected OAuth 2 access token, login cookie or other valid authentication credential. See https://developers.google.com/identity/sign-in/web/devconsole-project. [reason: "ACCESS_TOKEN_TYPE_UNSUPPORTED"
+metadata {
+  key: "service"
+  value: "generativelanguage.googleapis.com"
+}
+metadata {
+  key: "method"
+  value: "google.ai.generativelanguage.v1beta.GenerativeService.GenerateContent"
+}
+]
+2026-07-04 01:28:28,645 [WARNING] Gemini call failed (attempt 2) for 'Stock markets take winning run to third day; Sensex climbs 262 points': 401 Request had invalid authentication credentials. Expected OAuth 2 access token, login cookie or other valid authentication credential. See https://developers.google.com/identity/sign-in/web/devconsole-project. [reason: "ACCESS_TOKEN_TYPE_UNSUPPORTED"
+metadata {
+  key: "service"
+  value: "generativelanguage.googleapis.com"
+}
+metadata {
+  key: "method"
+  value: "google.ai.generativelanguage.v1beta.GenerativeService.GenerateContent"
+}
+]
+2026-07-04 01:28:31,646 [ERROR] Gemini classification failed twice for 'Stock markets take winning run to third day; Sensex climbs 262 points' — using fallback
+2026-07-04 01:28:31,662 [INFO] Saved [The Hindu - Business] Stock markets take winning run to third day; Sensex climbs 262 points -> Culture

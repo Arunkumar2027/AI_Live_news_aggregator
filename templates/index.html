@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+
+{% block title %}{{ active_category or "All Stories" }} — The Feed{% endblock %}
+
+{% block content %}
+
+  <div class="mb-8 rounded-3xl border border-[#d4af37]/15 bg-[#191511]/80 p-6 shadow-[0_28px_80px_rgba(0,0,0,0.25)]">
+    <div class="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
+      <div>
+        <h1 class="masthead text-3xl md:text-4xl font-semibold tracking-tight text-[#f5ecd8]">{{ active_category or "All Stories" }}</h1>
+        <p class="mt-2 max-w-2xl text-sm text-[#c8b698]">Premium headline overview with elegant styling, instantly sorted into curated categories.</p>
+      </div>
+      <span class="inline-flex items-center rounded-full border border-[#d4af37]/30 bg-[#2a2216]/80 px-4 py-2 text-sm text-[#f6efdd] shadow-sm">
+        {{ total }} article{{ "s" if total != 1 else "" }}
+      </span>
+    </div>
+  </div>
+
+  {% if articles|length == 0 %}
+    <div class="rounded-3xl border border-dashed border-[#d4af37]/25 bg-[#17120e]/80 py-16 text-center text-[#c8b698] shadow-[0_18px_60px_rgba(0,0,0,0.15)]">
+      No stories here yet. Once the aggregator runs, they'll show up in this tab automatically.
+    </div>
+  {% else %}
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      {% for a in articles %}
+      <article class="group rounded-[28px] border border-[#d4af37]/10 bg-[#120f0a]/85 p-6 shadow-[0_18px_45px_rgba(0,0,0,0.22)] transition duration-300 hover:-translate-y-1 hover:shadow-[0_30px_90px_rgba(0,0,0,0.32)]">
+        <div class="flex items-center justify-between gap-3 mb-4">
+          <span class="rounded-full bg-[#2e2719]/90 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.24em] text-[#d4af37]">{{ a.category }}</span>
+          <span class="text-[11px] uppercase tracking-[0.3em] text-[#a88f3e]">{{ a.fetched_at[:10] }}</span>
+        </div>
+        <a href="{{ a.url }}" target="_blank" rel="noopener noreferrer" class="masthead text-xl font-semibold leading-snug text-[#f8f0e0] transition-colors duration-200 group-hover:text-[#ffecb3]">
+          {{ a.title }}
+        </a>
+        {% if a.summary %}
+        <p class="mt-4 text-sm leading-6 text-[#c8b698] line-clamp-4">{{ a.summary | striptags | truncate(180) }}</p>
+        {% endif %}
+        <div class="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-[#ffffff0d] pt-4 text-xs text-[#b9a973]">
+          <span>{{ a.source }}</span>
+          <span>{{ a.fetched_at[:10] }}</span>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+
+    {% if total_pages > 1 %}
+    <div class="flex flex-col items-center gap-4 mt-10 text-sm md:flex-row md:justify-center">
+      {% if page > 1 %}
+        <a class="inline-flex items-center justify-center rounded-full border border-[#d4af37]/20 bg-[#1f1910]/90 px-4 py-2 text-[#f5ecd8] transition hover:border-[#d4af37] hover:bg-[#2d2412]"
+           href="?page={{ page - 1 }}">&larr; Newer</a>
+      {% endif %}
+      <span class="text-[#d5c597]">Page {{ page }} of {{ total_pages }}</span>
+      {% if page < total_pages %}
+        <a class="inline-flex items-center justify-center rounded-full border border-[#d4af37]/20 bg-[#1f1910]/90 px-4 py-2 text-[#f5ecd8] transition hover:border-[#d4af37] hover:bg-[#2d2412]"
+           href="?page={{ page + 1 }}">Older &rarr;</a>
+      {% endif %}
+    </div>
+    {% endif %}
+  {% endif %}
+
+{% endblock %}

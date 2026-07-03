@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{% block title %}The Feed{% endblock %}</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  body {
+    font-family: 'Source Sans 3', sans-serif;
+    background-image: radial-gradient(circle at top, rgba(212, 175, 55, 0.18), transparent 24%), linear-gradient(180deg, #0b0905 0%, #1c1913 100%);
+    color: #f7efe3;
+    min-height: 100vh;
+  }
+  .masthead { font-family: 'Fraunces', serif; }
+  .page-sheen {
+    background: linear-gradient(180deg, rgba(255,255,255,0.08), rgba(255,255,255,0));
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.12);
+  }
+  .tab-scroll::-webkit-scrollbar { height: 5px; }
+  .tab-scroll::-webkit-scrollbar-thumb { background: rgba(212, 175, 55, 0.9); border-radius: 9999px; }
+  .tab-scroll::-webkit-scrollbar-track { background: rgba(255,255,255,0.04); }
+  .glow-text { text-shadow: 0 2px 18px rgba(212, 175, 55, 0.35); }
+</style>
+</head>
+<body class="min-h-screen flex flex-col bg-[radial-gradient(circle_at_top,_rgba(212,175,55,0.15),_transparent_28%),linear-gradient(180deg,_#0b0905_0%,_#1c1913_100%)] text-[#f7efe3]">
+
+  <header class="relative overflow-hidden">
+    <div class="absolute inset-x-0 top-0 h-40 bg-[radial-gradient(circle_at_top,_rgba(212,175,55,0.18),_transparent_32%)] pointer-events-none"></div>
+    <div class="max-w-6xl mx-auto px-4 pt-8 pb-6 flex flex-col gap-6">
+      <div class="rounded-3xl border border-white/10 bg-black/35 backdrop-blur-lg p-6 shadow-[0_30px_90px_rgba(0,0,0,0.35)]">
+        <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4">
+          <div>
+            <a href="/" class="masthead text-4xl md:text-5xl font-black tracking-tight glow-text">The Feed</a>
+            <p class="mt-2 max-w-2xl text-sm uppercase tracking-[0.35em] text-[#d4b35b]">Gold-grade headlines, curated with style.</p>
+          </div>
+          <div class="rounded-full border border-[#d4b35b]/20 bg-[#1d1811]/80 px-4 py-2 text-xs uppercase tracking-[0.3em] text-[#f6efdd] shadow-sm">
+            {{ total }} stories tracked
+          </div>
+        </div>
+      </div>
+
+      <nav class="rounded-3xl border border-white/10 bg-[#16120c]/90 backdrop-blur-lg px-4 py-4 shadow-[0_20px_70px_rgba(0,0,0,0.25)]">
+        <div class="max-w-6xl mx-auto overflow-x-auto tab-scroll">
+          <ul class="flex flex-wrap gap-3 whitespace-nowrap text-sm">
+            <li>
+              <a href="/" class="inline-flex items-center justify-center rounded-full border px-4 py-2 transition-all duration-200 {{ 'border-[#d4af37] bg-[#2b2418] text-[#f6efdd] shadow-[0_0_0_1px_rgba(212,175,55,0.45)]' if active_category is none else 'border-transparent text-[#d7c69d] hover:border-[#d4af37] hover:text-white' }}">
+                All
+              </a>
+            </li>
+            {% for cat in categories %}
+            <li>
+              <a href="/category/{{ slugify(cat) }}" class="inline-flex items-center justify-center rounded-full border px-4 py-2 transition-all duration-200 {{ 'border-[#d4af37] bg-[#2b2418] text-[#f6efdd] shadow-[0_0_0_1px_rgba(212,175,55,0.45)]' if active_category == cat else 'border-transparent text-[#d7c69d] hover:border-[#d4af37] hover:text-white' }}">
+                {{ cat }} <span class="ml-2 rounded-full bg-[#0f0b06]/80 px-2 py-0.5 text-[11px] text-[#d4b35b]">{{ counts[cat] }}</span>
+              </a>
+            </li>
+            {% endfor %}
+          </ul>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 py-8">
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="border-t border-white/10 mt-12">
+    <div class="max-w-6xl mx-auto px-4 py-6 text-xs text-[#c2b49b] flex flex-col gap-3 sm:flex-row sm:justify-between">
+      <span>Aggregated from public RSS feeds. Categories assigned automatically.</span>
+      <span>&copy; {{ 2026 }} The Feed</span>
+    </div>
+  </footer>
+
+</body>
+</html>

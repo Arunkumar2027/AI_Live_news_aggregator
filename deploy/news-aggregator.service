@@ -1,0 +1,9 @@
+[Unit]
+Description=News Aggregator - Fetch & Classify Run (one-shot)
+
+[Service]
+Type=oneshot
+User=deploy
+WorkingDirectory=/home/deploy/news_aggregator
+EnvironmentFile=/home/deploy/news_aggregator/.env
+ExecStart=/home/deploy/news_aggregator/venv/bin/python aggregator.py
